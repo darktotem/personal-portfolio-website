@@ -1,0 +1,27 @@
+.arrow-button {
+  display: inline-flex;
+  align-items: center;
+  background: none;
+  border: 0;
+  cursor: pointer;
+  color: inherit;
+  font: 700 0.85rem/1 var(--font-ui);
+  text-transform: uppercase;
+}
+.arrow-button__circle,
+.arrow-button__pill {
+  display: grid;
+  place-items: center;
+  height: 46px;
+  border: 1px solid;
+  border-radius: 999px;
+  transition: transform 0.2s;
+}
+.arrow-button__circle { width: 46px; font-size: 1.1rem; }
+.arrow-button__pill { padding: 0 22px; }
+.arrow-button--butter { color: var(--butter); }
+.arrow-button--butter .arrow-button__pill { background: var(--butter); border-color: var(--butter); color: var(--maroon); }
+.arrow-button--maroon { color: var(--maroon); }
+.arrow-button--maroon .arrow-button__pill { background: var(--maroon); border-color: var(--maroon); color: var(--butter); }
+.arrow-button:hover .arrow-button__circle { transform: rotate(-45deg); }
+.arrow-button:disabled { opacity: 0.5; cursor: not-allowed; }
