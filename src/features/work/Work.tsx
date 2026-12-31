@@ -15,7 +15,7 @@ export default function Work() {
           <ProjectCard key={project.id} project={project} />
         ))}
       </div>
-      <p className="work__hint">Swipe to explore projects</p>
+      <p className="work__hint">Swipe to explore.</p>
     </section>
   )
 }

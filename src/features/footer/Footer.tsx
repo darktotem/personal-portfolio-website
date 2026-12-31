@@ -8,8 +8,8 @@ export default function Footer() {
   return (
     <footer className="footer">
       <div className="footer__panel">
-        <p className="footer__title">Let's bring<br />ideas to life</p>
-        <ArrowButton label="Contact me now" href="#contact" />
+        <p className="footer__title">Let's bring your<br />ideas to life</p>
+        <ArrowButton label="Reach Out" href="#contact" />
 
         <div className="footer__columns">
           <nav aria-label="Footer">
