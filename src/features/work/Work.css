@@ -1,0 +1,80 @@
+.work {
+  padding: var(--section) var(--gutter);
+}
+
+.work__list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(16px, 2vw, 28px);
+  margin-top: clamp(24px, 4svh, 48px);
+}
+.work__list > .project,
+.work__list > .project:nth-child(even) {
+  min-width: 0;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 16px;
+  align-items: start;
+}
+.work__list > .project:nth-child(even) .project__gallery { order: 0; }
+.work__list .project__main { aspect-ratio: 16 / 9; }
+.work__hint { display: none; }
+
+@media (max-width: 820px) {
+  .work__list {
+    display: flex;
+    gap: 20px;
+    overflow-x: auto;
+    margin: clamp(20px, 4svh, 36px) calc(-1 * var(--gutter)) 0;
+    padding: 0 var(--gutter) 16px;
+    scroll-snap-type: x mandatory;
+    scroll-padding-inline: var(--gutter);
+    overscroll-behavior-x: contain;
+    -webkit-overflow-scrolling: touch;
+  }
+  .work__list > .project,
+  .work__list > .project:nth-child(even) {
+    flex: 0 0 100%;
+    scroll-snap-align: start;
+  }
+  .work__hint {
+    display: block;
+    margin-top: 8px;
+    color: var(--butter-soft);
+    font: 400 0.75rem var(--font-ui);
+    text-align: center;
+  }
+}
+
+@media (max-height: 700px) {
+  .work__list { gap: 12px; margin-top: 18px; }
+  .work__list > .project,
+  .work__list > .project:nth-child(even) { gap: 10px; }
+  .work__list .project__info p { margin-top: 8px; }
+  .work__list .project__tags { gap: 6px; margin-top: 12px; }
+  .work__list .project__links { margin-top: 12px; }
+}
+
+@media (max-height: 500px) {
+  .work { padding-block: 12px; }
+  .work h2 { font-size: clamp(2rem, 5vw, 2.5rem); }
+  .work__list {
+    display: flex;
+    gap: 16px;
+    overflow-x: auto;
+    margin: 10px calc(-1 * var(--gutter)) 0;
+    padding: 0 var(--gutter) 12px;
+    scroll-snap-type: x mandatory;
+    scroll-padding-inline: var(--gutter);
+    overscroll-behavior-x: contain;
+  }
+  .work__list > .project,
+  .work__list > .project:nth-child(even) {
+    flex: 0 0 100%;
+    grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+    gap: 12px;
+    align-items: center;
+    scroll-snap-align: start;
+  }
+  .work__list .project__main { aspect-ratio: 16 / 10; }
+  .work__hint { display: block; margin-top: 0; }
+}
