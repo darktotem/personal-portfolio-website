@@ -8,7 +8,7 @@ export const skillGroups: SkillGroup[] = [
   {
     title: 'Frontend',
     note: 'Where I spend most of my time.',
-    items: ['TypeScript', 'React', 'JavaScript (ES6+)', 'HTML5', 'CSS3', 'Vite'],
+    items: ['Linux', 'TypeScript', 'React', 'JavaScript (ES6+)', 'HTML5', 'CSS3', 'Vite'],
   },
   {
     title: 'Backend and data',
@@ -18,6 +18,6 @@ export const skillGroups: SkillGroup[] = [
   {
     title: 'Workflow',
     note: 'How the work gets shipped.',
-    items: ['Git', 'GitHub','Linux'],
+    items: ['Git', 'GitHub','Docker', 'CI/CD','Cloud hosting'],
   },
 ]

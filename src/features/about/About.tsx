@@ -10,12 +10,12 @@ export default function About() {
 
       <article className="about__who">
         <h3>Who I am</h3>
-        <p>A frontend developer in Nairobi, studying software engineering at Moringa School.</p>
+        <p>A Tech and Finance Enthusiast, and professionally a full-stack web developer in Nairobi Kenya, aiming to change the world through philanthropy, mentorship and leadership while solving business problems through technology.</p>
       </article>
 
       <article className="about__what">
         <h3>What I build</h3>
-        <p>E-commerce, fintech, supply chain and point of sale apps: software people use to buy, pay and keep count.</p>
+        <p>E-commerce websites, Fin-tech solutions, B2B Applications, Creative landing pages that express a person's expression and brand.</p>
       </article>
 
       <div className="about__image">
@@ -28,7 +28,7 @@ export default function About() {
 
       <article className="about__how">
         <h3>How I work</h3>
-        <p>I start with what the person on the screen needs to do, then build typed, reusable components around it.</p>
+        <p>I start by trying to understand the business logic and workflow then listen to the client's wants before offering solutions that align with their needs before diving into the technical implementation.</p>
         <ArrowButton label="Get in touch" href="#contact" tone="maroon" />
       </article>
     </section>

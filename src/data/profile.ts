@@ -5,7 +5,7 @@ export const profile = {
   role: 'Fullstack Developer',
   location: 'Nairobi, Kenya',
   intro:
-    "I'm a fullstack developer in Nairobi, building clear, responsive web apps for shops, money and stock.",
+    "I'm a fullstack developer in Nairobi, building creative, secure and scalable web applications for businesses and individuals.",
   heroImage: '/hero.jpeg', // e.g. '/hero.png' (a cut-out PNG looks best)
   aboutImage: '/about.jpeg', // e.g. '/about.jpg'
   formspreeId: 'mwlbznzz',

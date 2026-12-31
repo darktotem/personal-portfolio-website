@@ -149,12 +149,12 @@ export default function Contact() {
     <section className="contact" id="contact">
       <div>
         <h2>Let's create something</h2>
-        <p>Have a project or a role in mind? Tell me what you're working on.</p>
+        <p>How about we make that idea or dream into a reality?</p>
       </div>
 
       {state.succeeded ? (
         <div>
-          <p className="contact__note" role="status">Thanks for reaching out. I'll get back to you soon.</p>
+          <p className="contact__note" role="status">This is the beginning of a great adventure. I shall return with haste.</p>
           {clientError && <p className="contact__note" role="alert">{clientError}</p>}
         </div>
       ) : (
@@ -163,7 +163,7 @@ export default function Contact() {
           {clientError && <p className="contact__note contact__wide" role="alert">{clientError}</p>}
           {isRateLimited && (
             <p className="contact__note contact__wide" role="status">
-              You have reached the limit of 3 messages in 24 hours. Try again in {formatWait(blockedUntil, now)}.
+              Do not fret for I will return listen to you requests. Now go on about your day and await for call {formatWait(blockedUntil, now)}.
             </p>
           )}
           <label>

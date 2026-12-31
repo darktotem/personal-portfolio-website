@@ -87,6 +87,7 @@
 .project__track {
   display: flex;
   aspect-ratio: 16 / 10;
+  max-height: calc(100dvh - clamp(32px, 8vw, 112px) - 120px);
   overflow-x: auto;
   border: 1px solid rgb(255 255 255 / 0.14);
   border-radius: clamp(18px, 3vw, 32px);
