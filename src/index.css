@@ -9,16 +9,24 @@
   --font-ui: 'Quantico', system-ui, sans-serif;
 
   --gutter: clamp(20px, 5vw, 80px);
-  --section: clamp(72px, 10vw, 140px);
+  --section: clamp(40px, 7svh, 96px);
 }
 
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-html { scroll-behavior: smooth; }
+html {
+  scroll-behavior: smooth;
+  scroll-snap-type: y mandatory;
+}
 body {
   background: var(--maroon);
   color: var(--butter);
   font: 400 1.125rem/1.55 var(--font-display);
   overflow-x: hidden;
+}
+main > section,
+.footer {
+  min-height: 100svh;
+  scroll-snap-align: start;
 }
 img { display: block; max-width: 100%; }
 a { color: inherit; text-decoration: none; }
@@ -29,6 +37,10 @@ h3 { font-size: clamp(1.5rem, 2.5vw, 2rem); line-height: 1.05; }
 :focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
 
 @media (prefers-reduced-motion: reduce) {
-  html { scroll-behavior: auto; }
+  html { scroll-behavior: auto; scroll-snap-type: y proximity; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
+}
+
+@media (max-height: 700px) {
+  :root { --section: clamp(20px, 5svh, 36px); }
 }
